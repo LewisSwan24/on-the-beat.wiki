@@ -1,3 +1,5 @@
+![On The Beat](images/social-preview.png)
+
 **Get talking to a stranger at a live gig, then get out of the way.**
 
 On The Beat is a phone app for one night at one venue, and a wristband to go
