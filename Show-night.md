@@ -15,8 +15,8 @@ Two run-sheets live in the repository:
 3. **During:** staff use `/staff` for their venue: reports, notices, moved
    times, closing a card, naming the opener.
 4. **06:00 at the venue:** the night ends by itself. Phones start fresh and
-   bands go back to their letters.
+   bands go back to their letters. Hold both buttons for 3 seconds to turn a
+   band off; one left unpaired and unplugged turns itself off after 30 minutes.
 
-The live relay's one machine is planned for about 100 people a venue; the README's
-[What is not done](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#what-is-not-done)
-has the measurements behind that number.
+The live relay's one machine is planned for about 100 people a venue;
+[What is not done](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/not-done.md) has the measurements behind that number.

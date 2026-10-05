@@ -1,6 +1,5 @@
-Everything is in the README's
-[Run it](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#run-it);
-this is the short version.
+Everything is in
+[docs/running.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/running.md); this is the short version.
 
 ```
 npm install

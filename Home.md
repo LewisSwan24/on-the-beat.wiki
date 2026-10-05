@@ -8,9 +8,8 @@ with it. You arm one of three cards — **SAY HI**, **FIRST SONG?**,
 learns the other's first name and where to meet.
 
 This wiki is a map. The repository's
-[README](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md) is
-the full documentation and the one that is kept up to date; each page here
-points into it.
+[README](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md) and its [docs/](https://github.com/LewisSwan24/on-the-beat/tree/main/docs) folder are the full
+documentation and the ones kept up to date; each page here points into them.
 
 ## Pages
 
@@ -18,14 +17,14 @@ points into it.
 - [[The wristband|Wristband]] — what it does, flashing it, its console.
 - [[Show night|Show-night]] — getting a venue ready, and the night itself.
 
-## In the README
+## In the docs
 
-- [The four promises, and where each one is kept](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#the-four-promises-and-where-each-one-is-kept)
-- [How it is built](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#how-it-is-built)
-- [The staff page](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#the-staff-page)
-- [Where this differs from the canvas, on purpose](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#where-this-differs-from-the-canvas-on-purpose)
-- [Abuse resistance](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#abuse-resistance)
-- [What is not done](https://github.com/LewisSwan24/on-the-beat/blob/main/README.md#what-is-not-done)
+- [How it works](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/how-it-works.md) — the four promises and where each one is kept, how it is built
+- [The staff page](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/staff-page.md)
+- [The wristband](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband.md) — and its firmware
+- [Where this differs from the canvas, on purpose](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/canvas.md)
+- [Abuse resistance](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/abuse-resistance.md)
+- [What is not done](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/not-done.md)
 
 ## Elsewhere
 
