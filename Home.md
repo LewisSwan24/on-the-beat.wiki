@@ -5,8 +5,11 @@
 On The Beat is a phone app for one night at one venue, and a wristband to go
 with it. You arm one of four cards — **SAY HI**, **FIRST SONG?**,
 **LET'S DANCE!**, **LET'S GUESS!** — and when two people both say yes, and
-only then, each learns the other's first name and where to meet. Once you
-have talked, **LET'S FINISH** ends the meeting kindly.
+only then, each learns the other's first name and where to meet. A meeting
+can grow to three or four: a newcomer joins only when everyone already in it
+says yes, and they all share one number and one spot. Once you have talked,
+**LET'S FINISH** ends the meeting kindly; in a meeting of three or four it
+takes only you out, and the rest go on.
 
 The README opens with a video of a whole night, three and a half minutes,
 on the repository's Zara Larsson test night.

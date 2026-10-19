@@ -3,9 +3,13 @@ the phone; the firmware also builds for an **M5StickS3**. It shows the card
 you armed in its colour and pulses it on the room's beat, lets you change the
 card with its side button, calls you when someone waves (wave back with a held
 button, or by raising your wrist and waving), answers each LET'S GUESS answer
-right or wrong, shows the meeting's number when two people match (knock the
-two bands together to say you found each other), asks and answers LET'S
-FINISH, unpairs from the wrist, and hears the other bands nearby by radio.
+right or wrong, shows the meeting's number when people match (knock two bands
+together, or hold the side button, to say you found each other), asks and
+answers LET'S FINISH, unpairs from the wrist, and hears the other bands nearby
+by radio. In a meeting of three or four everyone's band shows the same
+number; one side hold counts for the whole meeting, and the band plays found
+only once everyone in it has said it. Letting a newcomer in is answered on
+the phone.
 
 - [The wristband, step by step](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband-guide.md)
   — what a person needs: Wi-Fi, pairing, every button on every screen,
