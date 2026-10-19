@@ -41,9 +41,7 @@ a phone hotspot works.
 
 Each [release](https://github.com/LewisSwan24/on-the-beat/releases) carries
 one image per band that flashes whole at `0x0`, bootloader and partition table
-included. The latest release, v2026.10.05, is older than LET'S GUESS, LET'S
-FINISH, the beat and UNPAIR on the wrist; for those, build it yourself (below)
-or take the firmware CI keeps from the latest run on `main`.
+included.
 
 ```
 esptool.py --port COM9 write_flash 0x0 otb-wristband-full.bin                    # M5StickC Plus
@@ -51,7 +49,8 @@ esptool.py --chip esp32s3 --port COM8 write_flash 0x0 otb-wristband-s3-full.bin 
 ```
 
 A StickS3 still on its factory firmware needs the side button held to go into
-download mode first.
+download mode first. The images carry no Wi-Fi and no relay: set the Wi-Fi
+from a phone (above) or at the console, and the relay at the console.
 
 ## Building it yourself
 
