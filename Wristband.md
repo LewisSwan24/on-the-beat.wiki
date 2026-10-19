@@ -1,9 +1,26 @@
-The wristband is an **M5StickC Plus** (or Plus2) or an **M5StickS3**, worn on
-the wrist beside the phone. It shows the card you armed in its colour, lets
-you change it with two buttons, calls you when someone waves, shows the
-meeting's number when two people match, and hears the other bands nearby by
-radio. [docs/wristband.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband.md) says what each face and
-button does, and how the firmware is built.
+The wristband is an **M5StickC Plus** (or Plus2), worn on the wrist beside
+the phone; the firmware also builds for an **M5StickS3**. It shows the card
+you armed in its colour and pulses it on the room's beat, lets you change the
+card with its side button, calls you when someone waves (wave back with a held
+button, or by raising your wrist and waving), answers each LET'S GUESS answer
+right or wrong, shows the meeting's number when two people match (knock the
+two bands together to say you found each other), asks and answers LET'S
+FINISH, unpairs from the wrist, and hears the other bands nearby by radio.
+
+- [The wristband, step by step](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband-guide.md)
+  — what a person needs: Wi-Fi, pairing, every button on every screen,
+  lights and sounds, trouble. The phone's **Your wristband** page says the same.
+- [docs/wristband.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband.md)
+  — how it works inside, and how the firmware is built.
+
+## Wi-Fi from a phone
+
+A band that hears none of the networks it knows says `NO WI-FI`. Hold SIDE:
+it becomes a Wi-Fi of its own (`OTB-` and four letters) with a code on its
+face. Join it from a phone, pick the network, type its password, and SAVE AND
+RESTART. It keeps the last three networks set on it, plus the one it was built
+with, and joins the newest it can hear. It needs 2.4 GHz and no sign-in page;
+a phone hotspot works.
 
 ## Turning it off and on
 
@@ -24,7 +41,9 @@ button does, and how the firmware is built.
 
 Each [release](https://github.com/LewisSwan24/on-the-beat/releases) carries
 one image per band that flashes whole at `0x0`, bootloader and partition table
-included:
+included. The latest release, v2026.10.05, is older than LET'S GUESS, LET'S
+FINISH, the beat and UNPAIR on the wrist; for those, build it yourself (below)
+or take the firmware CI keeps from the latest run on `main`.
 
 ```
 esptool.py --port COM9 write_flash 0x0 otb-wristband-full.bin                    # M5StickC Plus
@@ -47,7 +66,7 @@ pio device monitor                # its console
 
 At 115200 baud. The ones you need first:
 
-- `ssid <name>` and `pass <password>` — the venue's Wi-Fi, kept across restarts.
+- `ssid <name>` and `pass <password>` — a Wi-Fi, kept across restarts; it keeps the last three set.
 - `relay https://on-the-beat.fly.dev` — or the address `npm run tunnel` prints.
 - `show` — Wi-Fi, relay, battery, what it shows, who it hears.
 - `channel <n>` — join the Wi-Fi only on that channel, so all bands of a night
