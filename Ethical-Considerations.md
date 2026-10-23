@@ -1,0 +1,45 @@
+On The Beat asks people to make themselves noticeable to strangers in a dark, crowded and often loud place, sometimes after a few drinks, so most of the ethical risk is about who can see and approach whom, and about what is left behind after the night. We worked through these risks using Loke and Matthews (2020) (TODO: check this framing matches how the course reading sets out the framework, and add the full reference), asking for each one who could be harmed, what the design does about it, and what is still open. The server enforces each protection, because a modified phone can show anything it likes, and each one has an automated test, listed in [Abuse resistance](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/abuse-resistance.md).
+
+[Image: the four promises screen]
+
+## Being found or followed
+
+The most serious harm we could think of is someone using the app to find a person who does not want to be found. The system never stores a position, so there is nothing to leak. A person is shown as being "in this room", and only a marker that the venue puts up, heard clearly by that person's own wristband, can narrow it to an area such as "near the bar". Before a match a person is a coloured band and at most a song pick, and the label for them is different on every phone, so two people cannot compare notes to work out who someone is. Contacts are only kept after the night if both people choose to keep each other, and each night gets a new random identity, so the server cannot link the same person across two nights.
+
+The wristband's "who is near" feature uses radio signal strength between bands. We only use it to decide who appears on someone's list and never show anyone how near another person is, but it has only been tried with a handful of bands and not in a real crowd.
+
+## Unwanted attention
+
+Interview participants wanted control over when they are approached, and that became the second and fourth promises. Nobody learns a name or sees a photo until both people say yes. A wave shows the other person a small dot so they can wave back, but a like on FIRST SONG? is never shown to anyone. Declining someone blocks them for the rest of the night, silently and in both directions, and the block survives leaving the room and coming back. One tap on NOT NOW takes a person off every list and keeps them off, even after a reload or a lost signal, until they turn it back on themselves.
+
+One participant asked to filter people by gender or age. We did not build this, because the same filter would let someone pick out exactly the kind of person they want to target. (TODO: confirm the team agrees with this reasoning.)
+
+Our first team test found that a lit wristband must never mark someone as being at the gig alone. A band showing SAY HI does signal that its wearer is open to talking, and we have not yet tested how that feels to wear in a real crowd.
+
+## Meeting a stranger safely
+
+A match gives both people a meeting spot from a short list set for each venue, such as by the door or by the cloakroom, so they meet somewhere inside the venue instead of choosing a place themselves. Either person can end the meeting with LET'S FINISH, which thanks the other person instead of just disappearing. If something goes wrong a person can report someone, and the report goes straight to the venue's own staff page and to staff phones as a notification. Reports are rate limited so that the feature cannot be used to flood staff, and the staff page is protected by a passcode that is never published.
+
+No real venue staff have used the staff page yet, so we do not know whether a report would reach someone who can act on it during a show.
+
+## Photos and clips
+
+LET'S DANCE! asks for five seconds of video or one posed photo, which is the most personal thing in the app. Clips are shared on the floor with no name attached, are only sent to people whose own screen shows them, and are kept in memory for one hour and never written to disk. The app asks for the front camera, so the person filming is the person in the clip.
+
+We have not solved the problem of other people in the crowd appearing in the background of a clip without having agreed to it.
+
+## Pairing a wristband
+
+A wristband shows a short code that a phone scans or types. We found that someone could stick their own code on another person's band so that the victim's phone pairs with the attacker's band instead. Every pairing now ends with a two-digit number on the band that was reached, and the phone asks whether that number is on your wrist. A decoy's number appears on the attacker's band, so the victim sees no number and says no.
+
+The check only works if people look at their wrist before tapping YES.
+
+## Honesty and inclusion
+
+During testing we had made up some shows and quiz questions, and we removed all of them on 19 October so the app only lists real shows with checked facts. A phone without a wristband is a complete way to use the app, so nobody is left out for not having the hardware. Animations stop when a phone asks for reduced motion.
+
+The wristband has no vibration motor, so it relies on light and sound, which are hard to notice in a loud venue. iPhone has had less testing than Android, and one group at the trade show could not scan a pairing code in Safari.
+
+## References
+
+TODO: Loke and Matthews (2020), full reference in the course's referencing style.

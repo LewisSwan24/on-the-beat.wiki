@@ -4,6 +4,8 @@
 - [[Running it|Running-it]]
 - [[The wristband|Wristband]]
 - [[Show night|Show-night]]
+- [[Design Process Overview|Design-Process-Overview]]
+- [[Ethical Considerations|Ethical-Considerations]]
 
 ---
 

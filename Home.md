@@ -23,6 +23,8 @@ documentation and the ones kept up to date; each page here points into them.
 - [[Running it|Running-it]] — on a laptop, on real phones, the tests.
 - [[The wristband|Wristband]] — what it does, flashing it, its console.
 - [[Show night|Show-night]] — getting a venue ready, and the night itself.
+- [[Design Process Overview|Design-Process-Overview]] — how the prototype came to be, and what testing and the trade show changed.
+- [[Ethical Considerations|Ethical-Considerations]] — the risks we found, what the design does about each, and what is still open.
 
 ## In the docs
 
