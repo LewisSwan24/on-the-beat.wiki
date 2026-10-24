@@ -1,4 +1,12 @@
-On The Beat asks people to make themselves noticeable to strangers in a dark, crowded and often loud place, sometimes after a few drinks, so most of the ethical risk is about who can see and approach whom, and about what is left behind after the night. We worked through these risks using Loke and Matthews (2020) (TODO: check this framing matches how the course reading sets out the framework, and add the full reference), asking for each one who could be harmed, what the design does about it, and what is still open. The server enforces each protection, because a modified phone can show anything it likes, and each one has an automated test, listed in [Abuse resistance](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/abuse-resistance.md).
+On The Beat asks people to make themselves noticeable to strangers in a dark, crowded and often loud place, sometimes after a few drinks, so most of the ethical risk is about who can see and approach whom, and about what is left behind after the night. In Week 9 we worked through these risks as a team with the Digital Ethics Canvas (Hardebolle et al., 2023), which looks at a digital solution through five lenses: welfare, fairness, autonomy, privacy and sustainability. For each lens we wrote down the risks we could see and how we might reduce them, starting from what our first round of interviews had told us. The sections below follow those risks into the prototype: what the design does about each one and what is still open. The server enforces each protection, because a modified phone can show anything it likes, and each one has an automated test, listed in [Abuse resistance](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/abuse-resistance.md).
+
+| Lens | Risk we wrote on the canvas | What the prototype does now |
+|---|---|---|
+| Welfare | Being marked as "the person who is alone" | No card or wristband says whether someone came alone, and a meeting can grow to four, so groups can join in too |
+| Fairness | Cues carried only by colour leave some people out | On the phone every card is named in words as well as shown in its colour |
+| Autonomy | Not knowing what the app is or whether you are ready to join | A wristband practice that can be skipped, a poster screen for the venue's wall, and NOT NOW to leave at any time |
+| Privacy | Identity theft and personal information shared with strangers | No name or photo until both people say yes, and a two-digit check when a wristband is paired |
+| Sustainability | Wristband batteries and the devices themselves | Not solved: a phone alone is a complete way to use the app, but the wristband battery is short |
 
 [Image: the four promises screen]
 
@@ -10,7 +18,7 @@ The wristband's "who is near" feature uses radio signal strength between bands. 
 
 ## Unwanted attention
 
-Interview participants wanted control over when they are approached, and that became the second and fourth promises. Nobody learns a name or sees a photo until both people say yes. A wave shows the other person a small dot so they can wave back, but a like on FIRST SONG? is never shown to anyone. Declining someone blocks them for the rest of the night, silently and in both directions, and the block survives leaving the room and coming back. One tap on NOT NOW takes a person off every list and keeps them off, even after a reload or a lost signal, until they turn it back on themselves.
+Interview participants wanted control over when they are approached, and that became the second and fourth promises. Nobody learns a name or sees a photo until both people say yes. A wave shows the other person a small dot so they can wave back, but a like on FIRST SONG? is never shown to anyone. Declining someone blocks them for the rest of the night, silently and in both directions, and the block survives leaving the room and coming back. One tap on NOT NOW takes a person off every list and keeps them off, even after a reload or a lost signal, until they turn it back on themselves. This is the "opt out anytime" we wrote on the canvas under autonomy.
 
 One participant asked to filter people by gender or age. We did not build this, because the same filter would let someone pick out exactly the kind of person they want to target. (TODO: confirm the team agrees with this reasoning.)
 
@@ -42,4 +50,4 @@ The wristband has no vibration motor, so it relies on light and sound, which are
 
 ## References
 
-TODO: Loke and Matthews (2020), full reference in the course's referencing style.
+Hardebolle, C., Macko, V., Ramachandran, V., Holzer, A., & Jermann, P. (2023). Digital Ethics Canvas: A guide for ethical risk assessment and mitigation in the digital domain. In *Proceedings of the 51st Annual Conference of the European Society for Engineering Education (SEFI)*. https://doi.org/10.21427/9WA5-ZY95
