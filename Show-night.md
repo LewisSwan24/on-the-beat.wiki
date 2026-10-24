@@ -1,10 +1,10 @@
 Two run-sheets live in the repository:
 
 - [docs/show-night.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/show-night.md)
-  — a real night: what to ask the venue, what to check before doors, the
+  is for a real night: what to ask the venue, what to check before doors, the
   staff page during the show, and what to do when something goes wrong.
 - [docs/rehearsal-night.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/rehearsal-night.md)
-  — a rehearsal with friends before the first real one.
+  is for a rehearsal with friends before the first real one.
 
 ## The short version
 

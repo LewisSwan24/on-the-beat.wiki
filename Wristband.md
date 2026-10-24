@@ -1,6 +1,6 @@
-The wristband is an **M5StickC Plus** (or Plus2), worn on the wrist beside
-the phone; the firmware also builds for an **M5StickS3**. It shows the card
-you armed in its colour and pulses it on the room's beat, lets you change the
+The wristband is an M5StickC Plus (or Plus2), worn on the wrist beside
+the phone; the firmware also builds for an M5StickS3. It shows the card
+you armed in its colour and pulses it on the room's beat. It lets you change the
 card with its side button, calls you when someone waves (wave back with a held
 button, or by raising your wrist and waving), answers each LET'S GUESS answer
 right or wrong, shows the meeting's number when people match (knock two bands
@@ -12,10 +12,10 @@ only once everyone in it has said it. Letting a newcomer in is answered on
 the phone.
 
 - [The wristband, step by step](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband-guide.md)
-  — what a person needs: Wi-Fi, pairing, every button on every screen,
+  is what a person needs: Wi-Fi, pairing, every button on every screen,
   lights and sounds, trouble. The phone's **Your wristband** page says the same.
 - [docs/wristband.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/wristband.md)
-  — how it works inside, and how the firmware is built.
+  covers how it works inside, and how the firmware is built.
 
 ## Wi-Fi from a phone
 
@@ -69,13 +69,13 @@ pio device monitor                # its console
 
 At 115200 baud. The ones you need first:
 
-- `ssid <name>` and `pass <password>` — a Wi-Fi, kept across restarts; it keeps the last three set.
-- `relay https://on-the-beat.fly.dev` — or the address `npm run tunnel` prints.
-- `show` — Wi-Fi, relay, battery, what it shows, who it hears.
-- `channel <n>` — join the Wi-Fi only on that channel, so all bands of a night
+- `ssid <name>` and `pass <password>`: a Wi-Fi, kept across restarts; it keeps the last three set.
+- `relay https://on-the-beat.fly.dev`, or the address `npm run tunnel` prints.
+- `show`: Wi-Fi, relay, battery, what it shows, who it hears.
+- `channel <n>`: join the Wi-Fi only on that channel, so all bands of a night
   hear each other; `channel 0` is any.
-- `forget` — back to nothing.
-- `off` — turn it off now (on USB it only says `UNPLUG`); `hold both` holds
+- `forget`: back to nothing.
+- `off`: turn it off now (on USB it only says `UNPLUG`); `hold both` holds
   both buttons as long as turning it off takes.
 
 `press`, `hold`, `face`, `snap`, `turn`, `near` and `marker` are covered in
