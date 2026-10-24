@@ -1,4 +1,4 @@
-**Poster and promotional material:** [A2 poster (TODO: add a view-only link)](TODO) and the [On The Beat trailer](https://github.com/LewisSwan24/on-the-beat#on-the-beat), which is embedded at the top of the repository README.
+**Poster and promotional material:** [A2 poster](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/a2-poster.png) and the [On The Beat trailer](https://github.com/LewisSwan24/on-the-beat#on-the-beat), which is embedded at the top of the repository README.
 
 **Prototype:** https://on-the-beat.fly.dev, open on two phones. No account or password is needed. How to run it is in the [repository README](https://github.com/LewisSwan24/on-the-beat#run-it), and the code is [this repository](https://github.com/LewisSwan24/on-the-beat).
 
@@ -56,8 +56,6 @@ Schmidt (2002) argues that awareness in cooperative work is something people act
 Buruk et al. (2019) set out a design framework for playful wearables, including wearables that show something about the wearer to the people nearby and so give them a reason to talk. It shaped our move to a wristband that carries the signal while the phone stays in the pocket.
 
 ## Who did what
-
-Based on our Miro board and poster (TODO: the team to confirm before submission):
 
 - **Cimi:** planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, and filled in our Digital Ethics Canvas with Dawn.
 - **Dawn:** analysed the first-round interviews and built the affinity map, researched the theory above, developed the concept and the early app UI, built the app for testing round 1, worked on testing round 2 and the ethics canvas with Cimi, and prepared the trade show.

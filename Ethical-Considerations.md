@@ -20,7 +20,7 @@ The wristband's "who is near" feature uses radio signal strength between bands. 
 
 Interview participants wanted control over when they are approached, and that became the second and fourth promises. Nobody learns a name or sees a photo until both people say yes. A wave shows the other person a small dot so they can wave back, but a like on FIRST SONG? is never shown to anyone. Declining someone blocks them for the rest of the night, silently and in both directions, and the block survives leaving the room and coming back. One tap on NOT NOW takes a person off every list and keeps them off, even after a reload or a lost signal, until they turn it back on themselves. This is the "opt out anytime" we wrote on the canvas under autonomy.
 
-One participant asked to filter people by gender or age. We did not build this, because the same filter would let someone pick out exactly the kind of person they want to target. (TODO: confirm the team agrees with this reasoning.)
+One participant asked to filter people by gender or age. We did not build this, because the same filter would let someone pick out exactly the kind of person they want to target.
 
 Our first team test found that a lit wristband must never mark someone as being at the gig alone. A band showing SAY HI does signal that its wearer is open to talking, and we have not yet tested how that feels to wear in a real crowd.
 
