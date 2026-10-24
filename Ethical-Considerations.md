@@ -8,7 +8,9 @@ On The Beat asks people to make themselves noticeable to strangers in a dark, cr
 | Privacy | Identity theft and personal information shared with strangers | No name or photo until both people say yes, and a two-digit check when a wristband is paired |
 | Sustainability | Wristband batteries and the devices themselves | Not solved: a phone alone is a complete way to use the app, but the wristband battery is short |
 
-[Image: the four promises screen]
+![The four promises screen](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/promises.png)
+
+*The four promises are shown before anyone joins, and the server keeps each one.*
 
 ## Being found or followed
 

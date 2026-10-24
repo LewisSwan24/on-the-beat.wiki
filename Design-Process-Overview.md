@@ -12,7 +12,9 @@ Our domain is live music, and in particular the wait between arriving at a venue
 
 We ran two rounds of semi-structured interviews about going to gigs, with four to six participants in each round, and coded them into themes (the transcripts and analyses are in our team repository, [cimi2232/DECO3500](https://github.com/cimi2232/DECO3500)). The first round kept returning to long waits, losing people in crowds, shared taste in an artist as the easiest way into a conversation, and wanting control over when you are approached. Solo fans wanted to meet others but feared interrupting, and judged who was approachable from smiles and eye contact. The second round added that energy and privacy vary across a night, so joining has to stay optional, and that a device should be useful and light enough to forget about.
 
-[Image: affinity map or interview themes from the Miro board]
+![The research half of our A2 poster](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/poster-research.png)
+
+*The research half of our A2 poster: the context, our design opportunity and what the interviews told us.*
 
 ### From Crew Pact to On The Beat
 
@@ -20,13 +22,21 @@ Our first direction, Crew Pact, let a group of friends agree a plan before the n
 
 From a team Figma prototype with three activity cards we kept one idea: arming a card replaces app content with an instruction about the room, so the phone goes back in the pocket. We wrote a design brief for a dark, loud room, one hand and people who feel self-conscious, with a safety model of four promises: nobody sees where you are, no name and no photo until you both say yes, one tap makes you invisible, and if someone declines you never see each other again that night.
 
-[Image: the four promises screen, and the first design canvas]
+![The four promises screen](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/promises.png)
+
+*The four promises, the first screen anyone sees.*
 
 ### Design revisions
 
 The design went through six revisions on 22 and 23 September, each checked screen by screen against the brief. Most problems were places where the design said one thing and did another, such as a match screen showing a song the person had never picked. Revision 6 added a real wristband (an M5StickC Plus), since the SAY HI card already told people to look for blue wristbands, but a phone without one stays a complete way to use the app.
 
-[Image: the wristband showing a match number, and the phone showing the same number]
+![A wristband showing MEET 45](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/wristband-meet.png)
+
+*A wristband during a meeting, its screen captured from a real band.*
+
+![Two phones in the same meeting](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/meeting-same-number.png)
+
+*Two phones in the same meeting show the same number and the same spot to meet.*
 
 ### Building and testing
 
@@ -37,11 +47,17 @@ The working build started on 24 September, with more than a thousand automated t
 - Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. People asked for more interactive mini-games and clearer instructions, and some did not realise they could skip an activity. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
 - On 19 October we let a meeting grow to four people, as long as everyone already in it says yes to the newcomer, and removed every show and quiz fact we had made up for testing.
 
-[Image: the four cards on the home screen]
+![The home screen and SAY HI armed](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/home-and-say-hi.png)
+
+*The home screen, where you swipe between the cards, and SAY HI once it is armed: the screen turns blue, which means hello.*
 
 ### What the exhibition changed
 
 At the Week 12 trade show we wrote down six pieces of feedback and fixed two the next day. A blinking number was a weak clue in a loud room, so people in a meeting can now send short notes such as "I'm by the stage", and HOLD IT UP shows the number full screen above a crowd. There were too many steps before anything happened, so the first name moved onto the promises page, returning visitors skip the start screen, and the wristband practice has a clear SKIP PRACTICE button.
+
+![Notes between the people in a meeting](https://github.com/LewisSwan24/on-the-beat/raw/main/docs/images/meeting-notes.png)
+
+*Added after the trade show: short notes between the people in a meeting, and HOLD IT UP to show the number full screen.*
 
 ### Limitations
 
