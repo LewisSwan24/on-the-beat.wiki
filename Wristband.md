@@ -1,3 +1,7 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-band-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-band-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-band-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-band-light.webp" width="880" alt="The wristband. What it does, flashing it, and its console."></picture>
+
+**English** · [简体中文](Wristband-zh)
+
 The wristband is an M5StickC Plus (or Plus2), worn on the wrist beside
 the phone; the firmware also builds for an M5StickS3. It shows the card
 you armed in its colour and pulses it on the room's beat. It lets you change the

@@ -1,3 +1,7 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-night-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-night-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-night-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-night-light.webp" width="880" alt="Show night. Getting a venue ready, and the night itself."></picture>
+
+**English** · [简体中文](Show-night-zh)
+
 Two run-sheets live in the repository:
 
 - [docs/show-night.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/show-night.md)

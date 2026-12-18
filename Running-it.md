@@ -1,3 +1,7 @@
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-run-phone-dark.webp"><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-run-phone-light.webp"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-run-dark.webp"><img src="https://raw.githubusercontent.com/wiki/LewisSwan24/on-the-beat/images/top-run-light.webp" width="880" alt="Running it. On a laptop, on real phones, and the tests."></picture>
+
+**English** · [简体中文](Running-it-zh)
+
 Everything is in
 [docs/running.md](https://github.com/LewisSwan24/on-the-beat/blob/main/docs/running.md); this is the short version.
 
